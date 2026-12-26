@@ -8,7 +8,7 @@ An independent digital exhibition about inventions and futures that almost happe
 
 The collection can be explored as a gallery, a timeline or one of six guided walks. Each exhibit brings its historical account together with references and a clearly marked counterfactual. A comparison room puts up to three histories beside one another, without pretending they share a single explanation.
 
-Visitors can keep a private notebook in their own browser and export it as JSON. Shared links contain exhibit and filter choices, never notes. No account, API key, backend or ChatGPT subscription is required.
+Visitors can keep a private notebook in their own browser and export it as JSON. Shared links contain exhibit and filter choices, never notes. The museum runs in the browser without an account or API key.
 
 ## Running locally
 
@@ -42,7 +42,7 @@ The interface uses native dialog focus management, semantic buttons and form lab
 
 ## Hosting
 
-Published using GitHub Pages from `main` → `/docs`. The same folder can be deployed to another static host or served under a custom domain without changing the application. GitHub hosts both the code and the public website. There is no dependency on ChatGPT hosting.
+GitHub Pages serves the `/docs` folder on `main`. You can also publish that folder on another static host or use a custom domain without changing the application.
 
 ## Editorial approach
 
